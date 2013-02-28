@@ -1,3 +1,3 @@
 Welcome to the lighp wiki !
 
-* [Structure des dossiers](Directories structure_fr)
+* [Structure des dossiers](wiki/Directories structure_fr)
