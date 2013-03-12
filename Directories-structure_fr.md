@@ -9,8 +9,6 @@ Voici la structure des fichiers du framework :
 * **db** : base de données JSON, si elle est activée
 * **etc** : fichiers de configuration
  * **app** : fichiers de configuration des applications
-  * **backend** : fichiers de configuration de l'espace d'administration
-  * **frontend** : fichiers de configuration de l'espace public
  * **core** : fichiers de configuration de base
 * **lib** : bibliothèques des modules
  * **entities** : entités
