@@ -8,10 +8,12 @@ Vous pouvez y accéder via l'URL _/admin/_.
 Par défaut, le nom d'utilisateur est _admin_ mot de passe est _admin_. Pour des raisons de sécurité évidentes, il est essenciel de modifier des identifiants.
 
 Vous devrez donc modifier le fichier _/etc/app/backend/login/config.json_.
+
 	{
 		"username": "admin",
 		"password": "admin"
 	}
+
 Ici, la configuration semble intuitive : **username** correspond au nom d'utilisateur, **password** au mot de passe.
 
 2. Utilisation
