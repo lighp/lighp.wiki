@@ -24,12 +24,14 @@ En résumé :
 
 Une configuration de base est nécessaire. Pour cela, éditez le fichier _/etc/core/website.json_. En voici un exemple :
 
-	{
-		"name":"Lighp",
-		"description":"A light-weight php framework based on a package system.",
-		"author":"Simon Ser",
-		"root":"/projects/lighp"
-	}
+```json
+{
+	"name":"Lighp",
+	"description":"A light-weight php framework based on a package system.",
+	"author":"Simon Ser",
+	"root":"/projects/lighp"
+}
+```
 
 Voici la signification des variables :
 * **name** : le nom du site
@@ -46,10 +48,12 @@ Par défaut, le nom d'utilisateur est _admin_ mot de passe est _admin_. Pour des
 
 Vous devrez donc modifier le fichier _/etc/app/backend/login/config.json_.
 
-	{
-		"username": "admin",
-		"password": "admin"
-	}
+```json
+{
+	"username": "admin",
+	"password": "admin"
+}
+```
 
 Ici, la configuration semble intuitive : **username** correspond au nom d'utilisateur, **password** au mot de passe.
 
