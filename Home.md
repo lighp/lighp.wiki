@@ -1,3 +1,21 @@
-Welcome to the lighp wiki !
+Bienvenue sur le wiki de **Lighp** !
+
+NB: no English version available yet...
+
+Installation et configuration
+=============================
+
+* [Guide d'installation](wiki/Installing_fr)
+* [Espace d'administration](wiki/Administration_fr)
+* [Routes](wiki/Routes_fr)
+
+Organisation générale
+=====================
 
 * [Structure des dossiers](wiki/Directories structure_fr)
+
+Liste des modules
+=================
+
+* **[packagecontrol](wiki/Module_packagecontrol_fr)** - le gestionnaire de paquets
+* **[contact](wiki/Module_contact_fr)** - le module de contact

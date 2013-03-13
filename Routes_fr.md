@@ -1,0 +1,1 @@
+Les routes permettent de faire correspondre des URLs à des pages du framework.
