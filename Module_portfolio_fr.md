@@ -17,7 +17,7 @@ Le module fournit les [routes](wiki/Routes_fr) suivantes :
 * **portfolio.html** : affiche la présentation du portfolio
 * **portfolio-category- _nom de la catégorie_ .html** : affiche une catégorie
 * **portfolio-project- _nom du projet_ .html** : affiche un projet
-* **about.html** : affiche la présentation de l'auteur
+* **portfolio-about.html** : affiche la présentation de l'auteur
 
 4. Utilisation
 ==============
