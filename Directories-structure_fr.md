@@ -1,7 +1,4 @@
 Voici la structure des fichiers du framework :
-* **var** : fichiers variables
- * **cache** : fichiers mis en [cache](wiki/Caching_fr)
- * **tmp** : [fichiers temporaires](wiki/Temporary files_fr)
 * **core** : bibliothèques de base
  * **dao** : _[Data Access Objects](wiki/DAOs_fr)_
 * **ctrl** : [contrôleurs](wiki/Controllers_fr)
@@ -18,6 +15,9 @@ Voici la structure des fichiers du framework :
  * **css** : feuilles de style CSS
  * **img** : images
  * **js** : scripts Javascript
-* **tpl** : [fichiers de modèles ( _templates_ )](wiki/Templates_fr)
+* **tpl** : [fichiers de modèles (<em>templates</em>)](wiki/Templates_fr)
  * **backend** : modèles de l'espace d'administration
  * **frontend** : modèles de l'espace public
+* **var** : fichiers variables
+ * **cache** : fichiers mis en [cache](wiki/Caching_fr)
+ * **tmp** : [fichiers temporaires](wiki/Temporary files_fr)
