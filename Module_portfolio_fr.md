@@ -27,8 +27,8 @@ Le module est gérable via l'[espace d'administration](wiki/Administration_fr).
 Attention : pour l'instant, la gestion du module n'est pas complète. Vous pouvez :
 * Gérer les catégories
 * Gérer les projets
-Mais vous ne pouvez pas :
-* Modifier la page "À propos"
-* Gérer les images associées aux projets/galleries
+* Gérer les images associées aux projets/galeries
 * Gérer les projets mis en avant
 * Gérer les galeries d'images des projets
+Mais vous ne pouvez pas :
+* Modifier la page "À propos"
