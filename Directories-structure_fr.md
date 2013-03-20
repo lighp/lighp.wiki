@@ -1,22 +1,23 @@
 Voici la structure des fichiers du framework :
-* **cache** : fichiers mis en cache
- * **tmp** : dossier temporaire
+* **var** : fichiers variables
+ * **cache** : fichiers mis en [cache](wiki/Caching_fr)
+ * **tmp** : [fichiers temporaires](wiki/Temporary files_fr)
 * **core** : bibliothèques de base
- * **dao** : _Data Access Objects_
-* **ctrl** : contrôleurs
+ * **dao** : _[Data Access Objects](wiki/DAOs_fr)_
+* **ctrl** : [contrôleurs](wiki/Controllers_fr)
  * **backend** : contrôleurs de l'espace d'administration
  * **frontend** : contrôleurs de l'espace public
-* **db** : base de données JSON, si elle est activée
+* **db** : [base de données JSON](wiki/DAOs_JsonDB_fr), si elle est activée
 * **etc** : fichiers de configuration
  * **app** : fichiers de configuration des applications
  * **core** : fichiers de configuration de base
-* **lib** : bibliothèques des modules
- * **entities** : entités
- * **managers** : gestionnaires
+* **lib** : bibliothèques des [modules](wiki/Modules_fr)
+ * **entities** : [entités](wiki/Entities_fr)
+ * **managers** : [gestionnaires](wiki/Managers_fr)
 * **public** : fichiers publics
  * **css** : feuilles de style CSS
  * **img** : images
  * **js** : scripts Javascript
-* **tpl** : fichiers de modèles (templates)
+* **tpl** : [fichiers de modèles ( _templates_ )](wiki/Templates_fr)
  * **backend** : modèles de l'espace d'administration
  * **frontend** : modèles de l'espace public
