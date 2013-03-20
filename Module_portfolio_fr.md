@@ -30,5 +30,6 @@ Attention : pour l'instant, la gestion du module n'est pas complète. Vous pouve
 * Gérer les images associées aux projets/galeries
 * Gérer les projets mis en avant
 * Gérer les galeries d'images des projets
+
 Mais vous ne pouvez pas :
 * Modifier la page "À propos"
