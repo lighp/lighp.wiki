@@ -8,6 +8,8 @@ Installation et configuration
 * [Guide d'installation](wiki/Installing_fr)
 * [Espace d'administration](wiki/Administration_fr)
 * [Routes](wiki/Routes_fr)
+* _[Data Access Objects](wiki/DAOs_fr)_
+* [Gestionnaires](wiki/Managers_fr)
 
 Organisation générale
 =====================
