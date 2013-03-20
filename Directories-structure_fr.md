@@ -4,7 +4,7 @@ Voici la structure des fichiers du framework :
 * **ctrl** : [contrôleurs](wiki/Controllers_fr)
  * **backend** : contrôleurs de l'espace d'administration
  * **frontend** : contrôleurs de l'espace public
-* **db** : [base de données JSON](wiki/DAOs_JsonDB_fr), si elle est activée
+* **db** : [base de données JSON](wiki/DAOs_JSONDB_fr), si elle est activée
 * **etc** : fichiers de configuration
  * **app** : fichiers de configuration des applications
  * **core** : fichiers de configuration de base
