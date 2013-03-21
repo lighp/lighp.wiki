@@ -15,6 +15,9 @@ Voici la structure des fichiers du framework :
  * **css** : feuilles de style CSS
  * **img** : images
  * **js** : scripts Javascript
+* **share** : fichiers partagés
+ * **locale** : [fichiers de traduction](Translating_fr)
+ * **doc** : fichiers de documentation (readme, copyright, etc...)
 * **tpl** : [fichiers de modèles (<em>templates</em>)](Templates_fr)
  * **backend** : modèles de l'espace d'administration
  * **frontend** : modèles de l'espace public
