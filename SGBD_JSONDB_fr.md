@@ -1,4 +1,4 @@
-**JSONDB** (<em>Javascript Object Notation Database</em>) est un [DAO](DAOs_fr) qui est basé sur l'enregistrement des données dans des fichiers JSON.
+**JSONDB** (<em>Javascript Object Notation Database</em>) est un [DAO](DAOs_fr) et [SGBD](http://fr.wikipedia.org/wiki/SGBD) qui est basé sur l'enregistrement des données dans des fichiers JSON.
 
 1. Fonctionnement
 =================
