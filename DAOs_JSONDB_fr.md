@@ -102,13 +102,15 @@ class BlogArticlesManager extends \core\Manager {
 	 * Récupérer les articles du blog.
 	 * @return array
 	 */
-	public function getArticles() { //Méthode pour 
+	public function getArticles() {
 		$db = $this->dao; //Ici, la base de données est le DAO
 		$file = $db->open('blog/articles'); //On ouvre le fichier correspondant
 
 		$collection = $file->read(); //On lit les données et on récupère la collection
 		$articles = array();
-		foreach($collection as $item) { //Pour chaque article, on va créer un objet BlogArticle à partir des données de la collection
+
+		//Pour chaque article, on va créer un objet BlogArticle à partir des données de la collection
+		foreach($collection as $item) {
 			$articles[] = new \lib\entities\BlogArticle($item);
 		}
 
