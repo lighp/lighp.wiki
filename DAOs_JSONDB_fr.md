@@ -1,5 +1,7 @@
 **JSONDB** (<em>Javascript Object Notation Database</em>) est un [DAO](DAOs_fr) et [SGBD](http://fr.wikipedia.org/wiki/SGBD) qui est basé sur l'enregistrement des données dans des fichiers JSON.
 
+Ses performances sont très mauvaises pas rapport à une base de données classique pour de gros volumes, mais ses objectifs sont la simplicité et le support de données non volumineuses. Idéal pour des sites légers, des sites vitrines, des modules ne stockant pas de nombreuses données.
+
 1. Fonctionnement
 =================
 
@@ -95,9 +97,9 @@ La plupart du temps, on utilisera la base de données au sein d'un [gestionnaire
 ```php
 <?php
 /**
- * Gestionnaire pour les articles du blog.
+ * Gestionnaire pour les articles du blog, fonctionnant avec JSONDB.
  */
-class BlogArticlesManager extends \core\Manager {
+class BlogArticlesManager_json extends BlogArticlesManager {
 	/**
 	 * Récupérer les articles du blog.
 	 * @return array
@@ -118,3 +120,4 @@ class BlogArticlesManager extends \core\Manager {
 	}
 }
 ```
+NB: la classe `BlogArticlesManager` doit être abstraite héritant de `\core\Manager`. Son principal intérêt est de spécifier des méthodes identiques pour `BlogArticlesManager_json` et les gestionnaires des autres [DAOs](DAOs_fr).
