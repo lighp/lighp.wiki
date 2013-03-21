@@ -1,9 +1,9 @@
 1. Téléchargement
 =================
 
-Vous pouvez télécharger la dernière version de Lighp depuis [cette page](tags/).
+Vous pouvez télécharger la dernière version de Lighp depuis [cette page](../tags/).
 
-Si vous voulez récupérer la dernière révision, rendez-vous sur la [page d'accueil](.). Néanmoins, attention : les révisions ne sont pas toujours très stables, veillez à ne pas les utiliser en production.
+Si vous voulez récupérer la dernière révision, rendez-vous sur la [page d'accueil](..). Néanmoins, attention : les révisions ne sont pas toujours très stables, veillez à ne pas les utiliser en production.
 
 2. Copie des fichiers
 =====================
@@ -42,7 +42,7 @@ Voici la signification des variables :
 3.2 Configuration de l'espace d'administration
 ----------------------------------------------
 
-Vous pouvez accéder à l'[espace d'administration](wiki/Administration_fr) via _/admin/_.
+Vous pouvez accéder à l'[espace d'administration](Administration_fr) via _/admin/_.
 
 Par défaut, le nom d'utilisateur est _admin_ mot de passe est _admin_. Pour des raisons de sécurité évidentes, il est essentiel de modifier des identifiants.
 
