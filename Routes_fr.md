@@ -29,7 +29,7 @@ Une route contient plusieurs éléments :
 En pratique, voici la structure JSON d'une route pour afficher un projet du module _portfolio_ :
 ```json
 {
-	"url":"/portfolio-project-([a-zA-Z0-9-_.]+)\\.html",
+	"url":"/portfolio-project-([a-zA-Z0-9-_.]+)\\\\.html",
 	"action":"showProject",
 	"vars": ["name"]
 }
