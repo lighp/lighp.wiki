@@ -29,3 +29,10 @@ Pour plus d'informations sur les routes, vous pouvez vous référer à [cette pa
 3. Les [_templates_](Templates_fr)
 ==================================
 
+
+4. Quoi d'autre ?
+=================
+
+Pour créer un module plus complexe gérant les accès à la base de données, offrant un espace d'administration ou autre, il vous faudra :
+* Créer des **[gestionnaires et entités](Tutorial_Managers and entities_fr)**
+* Etc...
