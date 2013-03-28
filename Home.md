@@ -5,21 +5,26 @@ NB: no English version available yet...
 Installation et configuration
 =============================
 
-* [Guide d'installation](wiki/Installing_fr)
-* [Espace d'administration](wiki/Administration_fr)
-* [Routes](wiki/Routes_fr)
-* _[Data Access Objects](wiki/DAOs_fr)_
-* [Gestionnaires](wiki/Managers_fr)
+* [Guide d'installation](Installing_fr)
+* [Espace d'administration](Administration_fr)
+* [Routes](Routes_fr)
+* _[Data Access Objects](DAOs_fr)_
+* [Gestionnaires](Managers_fr)
 
 Organisation générale
 =====================
 
-* [Structure des dossiers](wiki/Directories structure_fr)
-* [Fonctionnement des modules](wiki/Modules_fr)
+* [Structure des dossiers](Directories structure_fr)
+* [Fonctionnement des modules](Modules_fr)
 
 Liste des modules
 =================
 
-* **[packagecontrol](wiki/Module_packagecontrol_fr)** - le gestionnaire de paquets
-* **[portfolio](wiki/Module_portfolio_fr)** - le module de portfolio
-* **[contact](wiki/Module_contact_fr)** - le module de contact
+* **[packagecontrol](Module_packagecontrol_fr)** - le gestionnaire de paquets
+* **[portfolio](Module_portfolio_fr)** - le module de portfolio
+* **[contact](Module_contact_fr)** - le module de contact
+
+Contribuer
+==========
+
+* [Créer un module](Tutorial_Create a module_fr)
