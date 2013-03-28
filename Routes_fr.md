@@ -34,6 +34,6 @@ En pratique, voici la structure JSON d'une route pour afficher un projet du modu
 	"vars": ["name"]
 }
 ```
-Le masque est ```/portfolio-project-([a-zA-Z0-9-_.]+)\\.html``` (attention, le ```\``` doit être échappé en JSON). L'action qui sera appelée est _showProject_. La variable _name_ correspondra au contenu de la première parenthèse capturante.
+Le masque est ```/portfolio-project-([a-zA-Z0-9-_.]+)\.html``` (attention, le ```\``` doit être échappé en JSON). L'action qui sera appelée est _showProject_. La variable _name_ correspondra au contenu de la première parenthèse capturante.
 
 Par exemple, si l'utilisateur accède à la page _/portfolio-project-lighp.html_, l'action _showProject_ du module _portfolio_ sera appelée et la variable _name_ prendra la valeur _lighp_.
