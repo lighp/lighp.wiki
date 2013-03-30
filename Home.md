@@ -27,5 +27,6 @@ Liste des modules
 Contribuer
 ==========
 
+* [Traduction](wiki/Translating_fr)
 * [Créer un module](wiki/Tutorial_Create a module_fr)
 * _[Hello World !](wiki/Tutorial_Hello World_fr)_
