@@ -6,12 +6,12 @@ Les routes permettent de faire correspondre des URLs à des pages du framework.
 1.1 Routes des modules
 ----------------------
 
-Il y a un fichier de routes par module. Celui-ci se trouve dans **/etc/app/ _nom de l'application_ / _nom du module_ /routes.json**.
+Il y a un fichier de routes par module. Celui-ci se trouve dans **/etc/app/<em>nom de l'application</em>/<em>nom du module</em>/routes.json**.
 
 1.2 Routes des applications
 --------------------------
 
-Des routes appliquées aux applications sont également existantes. Elles se trouvent dans **/etc/app/ _nom de l'application_ /routes.json**.
+Des routes appliquées aux applications sont également existantes. Elles se trouvent dans **/etc/app/<em>nom de l'application</em>/routes.json**.
 
 Ces routes sont traitées avant les routes des modules, elles sont donc prioritaires. Elles sont également modifiables via l'[espace d'administration](wiki/Administration_fr).
 
