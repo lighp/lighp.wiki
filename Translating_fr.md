@@ -33,9 +33,9 @@ Il est possible d’accéder a une traduction depuis une template comme ceci :
 <?php
 $translation = $this->translation();
 
-$data = $translation->read(); //Lire toutes les traductions et les stocker dans $data
+$dictionnary = $translation->read(); //Lire toutes les traductions et les stocker dans $data
 
-$indexTranslation = $translation->get('comments'); //Récupérer une section de traduction
+$commentsDictionnary = $translation->get('comments'); //Récupérer une section de traduction
 
 $title = $translation->get('comments.title'); //Récupérer une seule traduction
 ```
