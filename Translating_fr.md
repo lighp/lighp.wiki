@@ -14,6 +14,7 @@ showArticle:
     title: 'Commentaires'
     description: '{{nbrComments}} commentaires ont étés postés :'
 ```
+NB: il est possible d'utiliser la syntaxe du moteur de _templates_ (Mustache) dans les fichiers de traduction.
 
 1. Accès a partir d'une _template_
 ==================================
@@ -34,7 +35,7 @@ $translation = $this->translation();
 
 $data = $translation->read(); //Lire toutes les traductions et les stocker dans $data
 
-$indexTranslation = $translation->get('index'); //Récupérer une section de traduction
+$indexTranslation = $translation->get('comments'); //Récupérer une section de traduction
 
-$title = $translation->get('index.title'); //Récupérer une seule traduction
+$title = $translation->get('comments.title'); //Récupérer une seule traduction
 ```
