@@ -37,3 +37,35 @@ En pratique, voici la structure JSON d'une route pour afficher un projet du modu
 Le masque est ```/portfolio-project-([a-zA-Z0-9-_.]+)\.html``` (attention, le ```\``` doit être échappé en JSON). L'action qui sera appelée est _showProject_. La variable _name_ correspondra au contenu de la première parenthèse capturante.
 
 Par exemple, si l'utilisateur accède à la page _/portfolio-project-lighp.html_, l'action _showProject_ du module _portfolio_ sera appelée et la variable _name_ prendra la valeur _lighp_.
+
+3. Construction d'une URL a partir d'une route
+==============================================
+
+Écrire des URLs en dur dans les liens des _templates_ n'est pas une bonne pratique :
+```html
+<p>Voir mon <a href="portfolio.html">portfolio</a> !</p>
+```
+En effet, l'URL `portfolio.html` correspond a une route d'un module. Or l'utilisateur peut modifier les routes des applications a sa guise, et celles-ci ont priorité sur les autres routes. Par exemple, si l'utilisateur veut se servir du portfolio comme page d'accueil, il ajoutera une route faisant correspondre `index.html` et le portfolio. Il y aura donc deux URLs pour accéder au même contenu : `portfolio.html` et `index.html`.
+
+Pour le référencement, ces doublons sont une mauvaise pratique. Il faut donc écrire les URLs en tenant compte des routes des applications.
+
+3.1 Dans une _template_
+-----------------------
+
+La syntaxe est la suivante :
+```html
+{{#buildUrl}}module action variable1 variable2 ...{{/buildUrl}}
+```
+Par exemple, pour le module _portfolio_ et l'action _index_ :
+```html
+<p>Voir mon <a href="{{#buildUrl}}portfolio index{{/buildUrl}}">portfolio</a> !</p>
+```
+Autre exemple, avec le module _blog_, l'action _showArticle_ et la 1e variable égale a _mon-super-article_ :
+```html
+<p>Voir mon <a href="{{#buildUrl}}blog showArticle mon-super-article{{/buildUrl}}">super article</a> !</p>
+```
+Il est aussi possible d'utiliser les variables des _templates_ :
+```html
+<p>Voir mon <a href="{{#buildUrl}}blog showArticle {{articleName}}{{/buildUrl}}">{{articleTitle}}</a> !</p>
+```
+Ici, la 1e variable aura pour valeur celle de la variable `articleName`.
