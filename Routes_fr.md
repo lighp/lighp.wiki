@@ -69,3 +69,21 @@ Il est aussi possible d'utiliser les variables des _templates_ :
 <p>Voir mon <a href="{{#buildUrl}}blog showArticle {{articleName}}{{/buildUrl}}">{{articleTitle}}</a> !</p>
 ```
 Ici, la 1e variable aura pour valeur celle de la variable `articleName`.
+
+3.1 Dans un contrôleur
+----------------------
+
+Le principe est le même. Voici son utilisation :
+```php
+<?php
+//Récupération du routeur
+$router = $this->app->router();
+
+//Module : "blog", action : "index"
+$url = $router->getUrl('blog', 'action');
+
+//Module : "blog", action : "showArticle", nom de l'article : "mon-super-article"
+$url = $router->getUrl('blog', 'action', array(
+  'articleName' => 'mon-super-article'
+));
+```
