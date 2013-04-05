@@ -59,11 +59,32 @@ Chaque _template_ est associée à une action précise, et se trouve dans le fic
 
 Par exemple, la _template_ associée à l'action _brewCoffee_ sera le fichier _/tpl/frontend/coffeePot/brewCoffee.html_. Elle pourra contenir du code HTML, l'insertion de parties variables se fera avec la syntaxe de Mustache.
 
+```html
+<h1>Préparation du café</h1>
+<p>Le café vient d'être préparé !</p>
+```
+
 4. Quoi d'autre ?
 =================
+
+4.1 Les fichiers Javascript et CSS
+----------------------------------
+
+Il est possible d'inclure des fichiers Javascript ou CSS dans les pages.
+
+* Pour lier un fichier CSS à une action : il faut créer le fichier **/public/css/app/<em>nom du module</em>/<em>nom de l'action</em>.css**. Par exemple, le fichier _/public/css/app/coffeePot/brewCoffee.css_ sera automatiquement inclus pour l'action _brewCoffee_ du module _coffeePot_. Le fonctionnement est le même pour les fichiers Javascript (il faut juste remplacer _css_ par _js_ : **/public/js/app/<em>nom du module</em>/<em>nom de l'action</em>.js**).
+* Pour lier un fichier CSS à un module : il faut créer le fichier **/public/css/app/<em>nom du module</em>.css**. Par exemple, le fichier _/public/css/app/coffeePot.css_ sera automatiquement inclus pour toutes les actions du module _coffeePot_. De même pour les fichiers Javascript : **/public/js/app/<em>nom du module</em>.js**.
+
+Il faut noter que certaines bibliothèques sont présentes de base (par exemple, [jQuery](http://jquery.com) ou [Twitter Bootstrap](http://twitter.github.com/bootstrap/).
+
+Concernant le Javascript, il existe un bibliothèque pour simplifier les appels à l'API du framework. Pour découvrir comment l'utiliser, lisez [cette page](Tutorial_Using Javascript_fr).
+
+4.2 Réaliser des modules plus complexes
+---------------------------------------
 
 Pour en savoir plus sur le fonctionnement d'un module, vous pouvez visiter [cette page](Modules_fr).
 
 Pour créer un module plus complexe gérant les accès à la base de données, offrant un espace d'administration ou autre, il vous faudra :
 * Créer des **[gestionnaires et entités](Tutorial_Managers and entities_fr)**
+* Créer un **[espace d'administration](Tutorial_Backend_fr)**
 * Etc...
