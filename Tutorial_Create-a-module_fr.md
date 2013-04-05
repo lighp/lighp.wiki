@@ -1,4 +1,4 @@
-Ce tutoriel vous aidera à créer un [module](Modules_fr).
+Ce tutoriel vous aidera à créer un [module](Modules_fr). La lecture de [la page les présentant](Modules_fr) est requise.
 
 1. Les [routes](Routes_fr)
 ==========================
