@@ -38,7 +38,8 @@ class ContactController extends \core\BackController {
 
 La _template_ principale contiendra juste le formulaire de contact. Voici donc le fichier _/tpl/frontend/contact/index.html_ :
 ```html
-<form action="" method="post"> <!-- Un page cible vide redirigera le visiteur vers la page courrante lors de la validation du formulaire -->
+<!-- Un page cible vide redirigera le visiteur vers la page courante lors de la validation du formulaire -->
+<form action="" method="post">
   
 </form>
 ```
