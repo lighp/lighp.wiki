@@ -13,9 +13,9 @@ Toute la configuration se fait via l'[espace d'administration](wiki/Administrati
 2.1 Gestion des dépôts
 ----------------------
 
-Il est possible d'ajouter des dépôts de paquets. Ceux-ci doivent suivre une structure précise. Voici les sources du dépôt officiel : https://github.com/simonser/lighp-repo.
+Il est possible d'ajouter des dépôts de paquets. Ceux-ci doivent suivre une structure précise. Voici les sources du dépôt officiel : https://github.com/lighp/lighp.repo.
 
-Pour ajouter le dépôt officiel, vous pouvez entrer l'URL suivante : https://raw.github.com/simonser/lighp-repo/master/.
+Pour ajouter le dépôt officiel, vous pouvez entrer l'URL suivante : `https://raw.github.com/lighp/lighp.repo/master/`.
 
 3. Utilisation
 ==============
