@@ -17,7 +17,7 @@ Un module peut être décomposé en plusieurs **actions**, chacune correspondant
 Par exemple, lorsque le visiteur accédera à l'URL `/billet-lighp-un-super-framework.html`, le framework devra comprendre que le visiteur demande à afficher le billet _Lighp, un super framework !_. Pour cela :
 
 1. Les **routes** vont faire correspondre l'URL demandée à l'action `showEntry`, en mettant de côté le nom du billet demandé, à savoir _lighp-un-super-framework_.
-2. Le **contrôleur** va être appelé, en demandant l'action `showEntry`. Il va demander au gestionnaire du blog de récupérer l'article _lighp-un-super-framework_.
+2. L'action `showEntry` du **contrôleur** va être appelée. Celui-ci va demander au gestionnaire du blog de récupérer l'article _lighp-un-super-framework_.
 4. Le **gestionnaire** va formuler la requête auprès du **DAO**, qui va lui retourner les données brutes. Le gestionnaire pourra alors en créer une **entité**.
-5. Le contrôleur ayant récupéré cette entité, il va la fourni à la _template_ qui gère l'affichage de la page pour l'action `showEntry`.
+5. Le contrôleur ayant récupéré cette entité, il va la fournir à la _template_ qui gère l'affichage de la page pour l'action `showEntry`.
 6. La _template_ affichera le billet du blog, en plaçant les données de l'entité dans un modèle HTML.
