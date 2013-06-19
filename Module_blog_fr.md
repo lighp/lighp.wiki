@@ -15,5 +15,5 @@ Vous pouvez modifier le format de la date et le nombre de billets par page dans 
 
 Le module fournit les [routes](wiki/Routes_fr) suivantes :
 * **/blog** : affiche les premiers billets.
-* **/blog/page/_n_** : affiche une page.
-* **/blog/post/_name_** : affiche un billet.
+* **/blog/page/<em>n</em>** : affiche une page.
+* **/blog/post/<em>name</em>** : affiche un billet.
