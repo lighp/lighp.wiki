@@ -29,10 +29,8 @@ Attention : pour l'instant, la gestion du module n'est pas complète. Vous pouve
 * Gérer les projets
 * Gérer les images associées aux projets/galeries
 * Gérer les projets mis en avant
-* Gérer les galeries d'images des projets
-* Modifier le texte de la page "À propos"
+* Gérer les galeries des projets
+* Modifier le texte et les liens de la page "À propos"
 
 Mais vous ne pouvez pas :
-* Modifier les liens de la page "À propos"
-
-Cette dernière opération se fera par modification manuelle du fichier _/db/portfolio/about_links.json_.
+* Uploader des images dans la galerie d'un projet
