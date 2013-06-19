@@ -1,4 +1,4 @@
-Le paquet **contact** va vous permettre de mettre en place un formulaire de contact par e-mail.
+Le paquet **module-contact** va vous permettre de mettre en place un formulaire de contact par e-mail.
 
 1. Installation
 ===============
