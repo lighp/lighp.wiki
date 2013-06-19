@@ -1,9 +1,9 @@
-Le paquet **portfolio** va vous permettre de mettre en place un portfolio (comme son nom l'indique), c'est-à-dire un espace pour présenter vos projets.
+Le paquet **module-portfolio** va vous permettre de mettre en place un portfolio (comme son nom l'indique), c'est-à-dire un espace pour présenter vos projets.
 
 1. Installation
 ===============
 
-Le paquet **portfolio** est disponible dans les dépôts officiels. Il vous suffit de l'installer.
+Le paquet **module-portfolio** est disponible dans les dépôts officiels. Il vous suffit de l'installer.
 
 2. Configuration du module
 ==========================
