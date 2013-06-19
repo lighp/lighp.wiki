@@ -23,6 +23,7 @@ Liste des modules
 * **[packagecontrol](wiki/Module_packagecontrol_fr)** - le gestionnaire de paquets
 * **[portfolio](wiki/Module_portfolio_fr)** - le module de portfolio
 * **[contact](wiki/Module_contact_fr)** - le module de contact
+* **[blog](wiki/Module_blog_fr)** - le module de blog
 
 Contribuer
 ==========
