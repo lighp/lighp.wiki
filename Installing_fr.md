@@ -39,6 +39,8 @@ Voici la signification des variables :
 * **author** : l'auteur du site
 * **root** : le dossier racine du site, s'il est dans un sous-dossier. Sinon, simplement laisser le champ vide.
 
+Une fois que cette opération est effectuée, vous pouvez accéder a Lighp. Néanmoins, aucun paquet n'est installé par défaut, vous tomberez donc sur une erreur 404.
+
 3.2 Configuration de l'espace d'administration
 ----------------------------------------------
 
