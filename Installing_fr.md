@@ -44,7 +44,7 @@ Une fois que cette opération est effectuée, vous pouvez accéder a Lighp. Néa
 3.2 Configuration de l'espace d'administration
 ----------------------------------------------
 
-Vous pouvez accéder à l'[espace d'administration](Administration_fr) via _/admin/_.
+Vous pouvez accéder à l'[espace d'administration](Administration_fr) via l'URL _/admin/_.
 
 Par défaut, le nom d'utilisateur est _admin_ mot de passe est _admin_. Pour des raisons de sécurité évidentes, il est essentiel de modifier des identifiants.
 
