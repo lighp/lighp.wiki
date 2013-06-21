@@ -37,7 +37,7 @@ Voici la signification des variables :
 * **name** : le nom du site
 * **description** : la description courte du site
 * **author** : l'auteur du site
-* **root** : le dossier racine du site, s'il est dans un sous-dossier. Sinon, simplement laisser le champ vide.
+* **root** : le chemin vers la racine du site par rapport au nom de domaine, si le site est dans un sous-dossier (avec un slash au début, sans slash a la fin). Sinon, simplement laisser le champ vide (pas de slash). Par exemple, si l'utilisateur doit taper _http://example.com/private/lighp/_ pour accéder au site, `root` sera `/private/lighp`. Si en tapant _http://example.com/_ l'utilisateur arrive directement sur le site, `root` sera vide.
 
 Une fois que cette opération est effectuée, vous pouvez accéder a Lighp. Néanmoins, aucun paquet n'est installé par défaut, vous tomberez donc sur une erreur 404.
 
