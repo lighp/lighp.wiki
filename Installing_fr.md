@@ -10,11 +10,11 @@ Si vous voulez récupérer la dernière révision, rendez-vous sur la [page d'ac
 
 Une fois le code récupéré, il faut décompresser l'archive et envoyer tous les fichiers sur le serveur.
 
-Pour que le gestionnaire de paquets puisse faire son travail, il devra avoir accès en écriture à tous les fichiers. Néanmoins, les scripts PHP dans le répertoire _/public/_ doivent être protégés en écriture pour qu'ils puissent être éxécutés.
+Pour que le gestionnaire de paquets puisse faire son travail, il devra avoir accès en écriture à tous les fichiers. Néanmoins, il est possible que les scripts PHP dans le répertoire _/public/_ et les fichiers _.htaccess_ doivent être protégés en écriture pour pouvoir être exécutés.
 
 En résumé :
 * Faire un chmod de tous les dossiers et fichiers en 0777.
-* Faire un chmod de tous les fichiers PHP situés dans _/public/_ en 0755.
+* Si vous obtenez une erreur 500, faire un chmod du fichier _.htaccess_ a la racine et dans le répertoire _/public/_ en 0755. Si l'erreur persiste, faire un chmod des fichiers PHP contenus dans _/public/_ en 0755.
 
 3. Configuration de base
 ========================
