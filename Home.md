@@ -31,3 +31,8 @@ Contribuer
 * [Traduction](wiki/Translating_fr)
 * [Créer un module](wiki/Tutorial_Create a module_fr)
 * [Exemples de modules](wiki/Examples_fr)
+
+A propos
+========
+
+* [Exemples de sites Web utilisant le framework](wiki/Websites examples_fr)
