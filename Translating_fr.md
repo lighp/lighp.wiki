@@ -21,9 +21,9 @@ NB: il est possible d'utiliser la syntaxe du moteur de _templates_ (Mustache) da
 
 Il est possible d’accéder a une traduction depuis une template comme ceci :
 ```html
-{{#translate}}title{{/translate}} <!-- Fonction de traduction classique -->
-{{#__}}title{{/__}} <!-- Fonction de traduction raccourcie -->
-{{#__}}comments.title{{/__}} <!-- Il est possible de naviguer dans les traductions avec une notation avec points -->
+{{dictionary.title}} <!-- Fonction de traduction classique -->
+{{_.title}} <!-- Fonction de traduction raccourcie -->
+{{_.comments.title}} <!-- Il est possible de naviguer dans les traductions avec une notation avec points -->
 ```
 
 2. Accès a partir d'un contrôleur
