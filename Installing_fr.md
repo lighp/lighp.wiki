@@ -5,7 +5,7 @@ Vous pouvez télécharger la dernière version de Lighp depuis [cette page](../t
 
 Si vous voulez récupérer la dernière révision, rendez-vous sur la [page d'accueil](..). Néanmoins, attention : les révisions ne sont pas toujours très stables, veillez à ne pas les utiliser en production.
 
-Dans le cas ou vous avez opté pour la dernière révision, vous devrez exécuter `composer install` pour mettre a jour les dépendances de Lighp. Pour en savoir plus sur Composer, visitez le site officiel : [http://getcomposer.org/](http://getcomposer.org/).
+Dans le cas ou vous avez opté pour la dernière révision, vous devrez exécuter `composer install` pour installer les dépendances de Lighp. Pour en savoir plus sur Composer, visitez le site officiel : [http://getcomposer.org/](http://getcomposer.org/).
 
 2. Copie des fichiers
 =====================
