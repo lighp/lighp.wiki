@@ -5,7 +5,7 @@ Ce tutoriel va vous permettre de créer un _Hello World_ sur Lighp. Nous allons 
 
 Dans notre exemple, une seule route : celle qui fait correspondre l'URL `hello-world.html` à l'action `index`.
 
-Créons donc le fichier _/etc/app/frontend/helloWorld/routes.json_ ressemblera à :
+Créons donc le fichier _/etc/app/frontend/helloWorld/routes.json_ qui ressemblera à :
 ```json
 [
 	{
