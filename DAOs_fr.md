@@ -54,7 +54,7 @@ C'est le DAO par défaut. La base de données est stockée dans `db/`.
 	"pdo":{
 		"callback":["\\core\\dao\\PDOFactory","getConnexion"],
 		"config": {
-			"dsn": "sqlite:/var/lib/core.db"
+			"dsn": "sqlite:var/lib/core.db"
 		}
 	}
 }
