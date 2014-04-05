@@ -25,6 +25,7 @@ Une route contient plusieurs éléments :
 * son **module**, si la route est une route d'application. Dans le cas d'une route d'un module, inutile de spécifier ce dernier.
 * son **action**
 * éventuellement ses **variables** (ex: ID d'une news à afficher contenu dans l'URL). La première variable va correspondre à la première parenthèse capturante du masque, la deuxième variable à la deuxième parenthèse capturante, etc..
+* il est aussi possible de définir une route comme redirection. Une en-tête HTTP 301 sera renvoyée et l'utilisateur sera redirigé.
 
 En pratique, voici la structure JSON d'une route pour afficher un projet du module _portfolio_ :
 ```json
@@ -37,6 +38,8 @@ En pratique, voici la structure JSON d'une route pour afficher un projet du modu
 Le masque est ```/portfolio-project-([a-zA-Z0-9-_.]+)\.html``` (attention, le ```\``` doit être échappé en JSON). L'action qui sera appelée est _showProject_. La variable _name_ correspondra au contenu de la première parenthèse capturante.
 
 Par exemple, si l'utilisateur accède à la page _/portfolio-project-lighp.html_, l'action _showProject_ du module _portfolio_ sera appelée et la variable _name_ prendra la valeur _lighp_.
+
+Il est aussi possible d'ajouter `"redirect": true` pour définir la route comme redirection.
 
 3. Construction d'une URL a partir d'une route
 ==============================================
