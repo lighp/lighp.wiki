@@ -7,13 +7,18 @@ La liste des DAOs activés est configurée dans le fichier _/etc/core/daos.json_
 ```json
 {
 	"pdo":{
-		"callback":["\\core\\dao\\PDOFactory","getMysqlConnexion"],
-		"config":{}
+		"callback":["\\core\\dao\\PDOFactory","getConnexion"],
+		"config": {
+			"dsn": "mysql:host=localhost;dbname=lighp",
+			"username": "root",
+			"password": "",
+			"driver_options": {}
+		}
 	},
 	"json":{
 		"callback":["\\core\\dao\\JSONDBFactory","getLocalConnexion"],
 		"config":{},
-		"default":1
+		"default":true
 	}
 }
 ```
