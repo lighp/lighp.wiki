@@ -8,9 +8,9 @@ Il vous suffit de télécharger et copier le fichier `installer.php` sur votre s
 
 ## 1. Téléchargement
 
-Vous pouvez télécharger la dernière version de Lighp depuis [cette page](../tags/).
+Vous pouvez télécharger la dernière version de Lighp depuis [cette page](https://github.com/lighp/lighp/releases).
 
-Si vous voulez récupérer la dernière révision, rendez-vous sur la [page d'accueil](..). Néanmoins, attention : les révisions ne sont pas toujours très stables, veillez à ne pas les utiliser en production.
+Si vous voulez récupérer la dernière révision, rendez-vous sur la [page d'accueil](https://github.com/lighp/lighp). Néanmoins, attention : les révisions ne sont pas toujours très stables, veillez à ne pas les utiliser en production.
 
 Dans le cas ou vous avez opté pour la dernière révision, vous devrez exécuter `composer install` pour installer les dépendances de Lighp. Pour en savoir plus sur Composer, visitez le site officiel : [http://getcomposer.org/](http://getcomposer.org/).
 
