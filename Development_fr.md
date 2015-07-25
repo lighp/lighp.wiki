@@ -5,4 +5,4 @@ cd public
 php -S localhost:8000 router.php
 ```
 
-Vous pouvez ensuite accéder à Lighp en accédant à l'URL http://localhost:8000.
+Vous pouvez ensuite accéder à Lighp en accédant à l'URL [http://localhost:8000](http://localhost:8000).
