@@ -11,7 +11,7 @@ Créons donc le fichier _/etc/app/frontend/contact/routes.json_ ressemblera à :
 ```json
 [
 	{
-		"url":"/contact\\\\.html",
+		"url":"/contact\\.html",
 		"action":"index"
 	}
 ]
