@@ -9,7 +9,7 @@ Créons donc le fichier _/etc/app/frontend/helloWorld/routes.json_ qui ressemble
 ```json
 [
 	{
-		"url":"/hello-world\\\\.html",
+		"url":"/hello-world\\.html",
 		"action":"index"
 	}
 ]
