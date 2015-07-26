@@ -5,7 +5,7 @@ Cette page contient quelques notes sur le développement de Lighp.
 Vous pouvez utiliser le serveur de développement de PHP pour éviter d'avoir à configurer un serveur web :
 
 ```bash
-composer run-script server
+php -t public -S localhost:8000 public/router.php
 ```
 
 Vous pouvez ensuite accéder à Lighp en accédant à l'URL [http://localhost:8000](http://localhost:8000).
