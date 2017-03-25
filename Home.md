@@ -30,7 +30,7 @@ Contribuer
 
 * [Traduction](wiki/Translating_fr)
 * [Développement](wiki/Development_fr)
-* [Créer un module](wiki/Tutorial_Create a module_fr)
+* [Créer un module](wiki/Tutorial_Create-a-module_fr)
 * [Exemples de modules](wiki/Examples_fr)
 
 A propos
