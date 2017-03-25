@@ -14,7 +14,7 @@ Installation et configuration
 Organisation générale
 =====================
 
-* [Structure des dossiers](wiki/Directories structure_fr)
+* [Structure des dossiers](wiki/Directories-structure_fr)
 * [Fonctionnement des modules](wiki/Modules_fr)
 
 Liste des modules
